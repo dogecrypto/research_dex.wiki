@@ -8,6 +8,14 @@ DEXを作るに当たり必要となる各種技術内容の調査
 
 Dexでは取引所はSmart Contract経由で行われる、それに関する各種実装調査
 
+取引所のContractはExchangeという名前にするのが一般的
+
+* idex
+
+* forkdelta
+
+* bancor
+
 ### link
 
 ## API
