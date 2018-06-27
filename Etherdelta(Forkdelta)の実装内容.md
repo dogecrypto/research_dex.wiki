@@ -35,3 +35,16 @@ jQueryで頑張ってる
 ## Forkdeltaの動かし方
 
 SmartContract, API, dapp(UI)の動かし方に関する説明
+
+### Smart Contract
+
+https://github.com/forkdelta/smart_contract
+
+* solc 0.4.24だと動かねえ。。。
+  * truffleはsolc version指定できないしオワタ
+  * truffleをダウングレードするか？
+
+```
+Truffle v4.1.12 (core: 4.1.12)
+Solidity v0.4.24 (solc-js)
+```
