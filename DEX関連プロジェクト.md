@@ -12,6 +12,18 @@
   * https://github.com/0xProject
 
 
+* bancor
+  * 取引価格は自動計算
+  * 取引所ではない
+  * 販売所に近い？
+  * https://www.bancor.network/
+  * https://about.bancor.network/
+  * https://github.com/bancorprotocol
+
+* airswap
+  * オフチェーン注文
+  * https://www.airswap.io/
+  * https://github.com/airswap
 
 ## DEX関連プロジェクト(Ethereum以外も含む)
 
