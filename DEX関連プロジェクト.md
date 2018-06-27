@@ -31,7 +31,7 @@ dappradar利用するのもあり
 13	Erc dEX	178	0.0034%
 14	IDT Exchange	58	0.0011%
 ```
-上位のetherdelta(forkdelta)、idex、bancor、radar relay、airswap、0x、forkdeltaあたり参考にするのが良さそう。
+上位のetherdelta(forkdelta)、idex、bancor、radar relay、airswap、0xあたり参考にするのが良さそう。
 
 あまり使われていないが0x使ってるいい感じのUIとか実装してるプロジェクト参考にするのもあり。
 
