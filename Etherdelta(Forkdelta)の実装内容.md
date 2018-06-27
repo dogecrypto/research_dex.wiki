@@ -4,8 +4,10 @@ https://forkdelta.github.io/
 ## Smart Contract
 
 * https://github.com/forkdelta/smart_contract
-
 * https://etherscan.io/address/0x3a2aEdc3B54A99e429ae36637681d4560cE5C05b
+
+* https://www.reddit.com/r/EtherDelta/comments/6kdiyl/smart_contract_overview/
+
 
 ## API
 
