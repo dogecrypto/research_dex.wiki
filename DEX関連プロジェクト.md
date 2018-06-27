@@ -1,6 +1,6 @@
 ## 調査方法
 
-* Etherscanのdex、Etherscanのtoken, Coinmarketcapのtokenあたりから調査していく
+Etherscanのdex、Etherscanのtoken, Coinmarketcapのtokenあたりから調査していく
 
 * https://coinmarketcap.com/tokens/
 * https://etherscan.io/tokens
@@ -10,7 +10,7 @@
 
 ### 統計データ
 
-* 4位のDDEX以外は1%未満
+4位のDDEX以外は1%未満
 
 ```
 1	Ether Delta	3129644	59.7319%
@@ -70,6 +70,7 @@
   * https://kyber.network/
   * https://github.com/kybernetwork
 
+
 * airswap
   * token rank 151
   * オフチェーン注文
@@ -82,25 +83,29 @@
   * oasis dexとかとも関連あり
   * https://district0x.io/
 
-* blocknet
-  * https://www.blocknet.co/
+
+* ddex
+  * オープンソースプロジェクトは少なめ
+  * https://ddex.io/
+  * https://github.com/ddexnet
 
 * radar relay
   * 0x利用
   * https://radarrelay.com/
   * https://github.com/RadarRelay
 
+
 * erc dex
   * https://ercdex.com/
 
-* ddex
-  * https://ddex.io/
+* token jar
+  * https://tokenjar.io/
+  * https://support.tokenjar.io/
 
 * oasis dex
   * https://oasisdex.com/
   * https://github.com/OasisDEX
   * https://github.com/OasisDEX/oasis/wiki
-
 
 * open relay
   * https://openrelay.xyz/
@@ -115,6 +120,7 @@
 ## DEX関連プロジェクト(Ethereum以外も含む)
 
 * bitshare
+  * coin rank 32
   * grapheneベース
   * メジャー通貨のatomic swap可能
   * win, mac, linuxアプリあり
@@ -122,8 +128,10 @@
   * Daniel Larimer関連プロジェクト
   * https://bitshares.org
   * https://github.com/bitshares
+  * https://coinmarketcap.com/currencies/bitshares/
 
 * waves
+  * coin rank 42
   * オープンソースがかなり充実してるプロジェクト
   * bitshareより活発な印象
   * waves platform上には15892 tokenがある
@@ -135,3 +143,9 @@
   * https://github.com/wavesplatform
   * https://github.com/wavesplatform/Waves
   * http://dev.pywaves.org/generators/
+  * https://coinmarketcap.com/currencies/waves/
+
+* blocknet
+  * coin rank 114
+  * https://www.blocknet.co/
+  * https://coinmarketcap.com/currencies/blocknet/
