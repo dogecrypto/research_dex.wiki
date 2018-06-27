@@ -20,3 +20,4 @@
 * https://developers.radarrelay.com/sdk/#sdk-reference
 * https://developers.radarrelay.com/bot-tutorial/
   * korvanテストネットワークでのwallet作成、faucetへのeth充填、取引まで対応している
+  * 取引の流れが分かる感じ
