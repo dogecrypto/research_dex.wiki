@@ -44,6 +44,10 @@ airswap
 
 スマートコントラクトと連携するためのAPIの調査
 
+Etherdelta
+
+* https://github.com/etherdelta/etherdelta.github.io/blob/master/docs/API.md
+
 forkdelta
 
 * https://github.com/forkdelta/backend-replacement
