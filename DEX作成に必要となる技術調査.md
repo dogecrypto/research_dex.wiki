@@ -26,6 +26,7 @@ airswap
 * https://etherscan.io/address/0x27054b13b1b798b345b591a4d22e6562d47ea75a
 * https://etherscan.io/address/0x8fd3121013a07c57f0d69646e86e7a4880b467b7
 * https://github.com/airswap/contracts
+* https://blog.airswap.io/smart-contracts-and-bug-bounty-ad75733eb53f
 
 ### link
 
