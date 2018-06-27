@@ -57,6 +57,7 @@ dappradar利用するのもあり
 
 * ethfinex
   * https://www.ethfinex.com/
+  * https://github.com/ethfinex
 
 * 0x
   * token rank 10
