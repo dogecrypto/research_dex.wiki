@@ -14,6 +14,10 @@ idex
 
 * https://etherscan.io/address/0x2a0c0dbecc7e4d658f48e01e3fa353f44050c208
 
+Etherdelta
+
+* https://www.reddit.com/r/EtherDelta/comments/6kdiyl/smart_contract_overview/
+
 forkdelta
 
 * https://etherscan.io/address/0x8d12a197cb00d4747a1fe03395095ce2a5cc6819
@@ -42,8 +46,7 @@ airswap
 forkdelta
 
 * https://github.com/forkdelta/backend-replacement
-* https://github.com/forkdelta/backend-replacement/tree/master/docs/api
-
+* https://github.com/forkdelta/backend-replacement/tree/master/docs/apix
 ## UI
 
 実際に取引する際のUIの調査
