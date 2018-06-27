@@ -71,6 +71,8 @@ dappradar利用するのもあり
 * kyber
   * token rank 32
   * KyberNetwork is a new system which allows the exchange and conversion of digital assets.
+  * オープンソース多数公開
+  * web wallet、smart contract、airdropツールなどなど
   * https://kyber.network/
   * https://github.com/kybernetwork
 
