@@ -4,6 +4,17 @@
 
 ## DEX関連プロジェクト(Ethereumオンリー)
 
+* idex
+  * 現状一番人気のプロジェクト
+  * auroraDAO
+  * https://idex.market/
+  * https://github.com/AuroraDAO
+
+* forkdelta
+  * etherdeltaのフォーク版
+  * https://github.com/forkdelta/
+  * https://forkdelta.github.io/
+
 * 0x
   * relay (offchain orderをサーバーに保存して、取引成立したらブロックチェーンに書き込む方式？)
   * 0xを利用してるプロジェクト(主にdex)はそこそこある
