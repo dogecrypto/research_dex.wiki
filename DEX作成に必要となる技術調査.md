@@ -28,6 +28,7 @@ airswap
 * https://github.com/airswap/contracts
 * https://blog.airswap.io/smart-contracts-and-bug-bounty-ad75733eb53f
 * https://github.com/airswap/developers
+* https://swap.tech/whitepaper/#smart-contract
 
 ### link
 
