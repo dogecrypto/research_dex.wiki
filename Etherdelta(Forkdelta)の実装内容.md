@@ -31,3 +31,5 @@ jQueryで頑張ってる
 * https://www.reddit.com/r/ForkDelta
 
 ## Forkdeltaの動かし方
+
+SmartContract, API, dapp(UI)の動かし方に関する説明
