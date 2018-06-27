@@ -20,7 +20,7 @@
   * メジャー通貨のatomic swap可能
   * win, mac, linuxアプリあり
   * かなり前からある取引所
-  * Daniel Larimer
+  * Daniel Larimer関連プロジェクト
   * https://bitshares.org
   * https://github.com/bitshares
 
