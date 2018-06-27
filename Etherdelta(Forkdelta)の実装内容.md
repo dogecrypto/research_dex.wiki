@@ -30,6 +30,7 @@ jQueryで頑張ってる
 ## その他資料
 
 * https://www.reddit.com/r/ForkDelta
+* https://www.reddit.com/r/EtherDelta
 
 ## Forkdeltaの動かし方
 
