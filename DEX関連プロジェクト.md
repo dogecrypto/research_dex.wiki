@@ -73,6 +73,7 @@ dappradar利用するのもあり
   * KyberNetwork is a new system which allows the exchange and conversion of digital assets.
   * オープンソース多数公開
   * web wallet、smart contract、airdropツールなどなど
+  * web walletはなかなかよさげ？
   * https://kyber.network/
   * https://github.com/kybernetwork
 
