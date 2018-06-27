@@ -7,6 +7,8 @@
 ## Smart Contract
 ## API
 
+## SDK
+
 ## link
 
 * https://support.radarrelay.com/en/support/home
@@ -17,3 +19,4 @@
 * https://developers.radarrelay.com/dapp-tutorial
 * https://developers.radarrelay.com/sdk/#sdk-reference
 * https://developers.radarrelay.com/bot-tutorial/
+  * korvanテストネットワークでのwallet作成、faucetへのeth充填、取引まで対応している
