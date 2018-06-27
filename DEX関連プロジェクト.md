@@ -35,3 +35,4 @@
   * https://wavesplatform.com/developers
   * https://github.com/wavesplatform
   * https://github.com/wavesplatform/Waves
+  * http://dev.pywaves.org/generators/
