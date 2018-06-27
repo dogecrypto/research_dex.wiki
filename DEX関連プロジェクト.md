@@ -74,7 +74,9 @@ dappradar利用するのもあり
   * オープンソース多数公開
   * web wallet、smart contract、airdropツールなどなど
   * web walletはなかなかよさげ？
+  * ropstenとかにもdeployしている
   * https://kyber.network/
+  * https://ropsten.kyber.network/exchange
   * https://github.com/kybernetwork
   * https://github.com/KyberNetwork/smart-contracts
   * https://github.com/KyberNetwork/KyberWallet
