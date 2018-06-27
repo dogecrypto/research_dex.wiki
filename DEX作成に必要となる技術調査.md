@@ -17,6 +17,7 @@ idex
 Etherdelta
 
 * https://www.reddit.com/r/EtherDelta/comments/6kdiyl/smart_contract_overview/
+  * Smart Contractの説明
 
 forkdelta
 
