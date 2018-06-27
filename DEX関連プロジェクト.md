@@ -1,9 +1,17 @@
-
 ## 調査方法
 
 * Etherscanのdex、Etherscanのtoken, Coinmarketcapのtokenあたりから調査していく
 
 ## DEX関連プロジェクト(Ethereumオンリー)
+
+* 0x
+  * relay (offchain orderをサーバーに保存して、取引成立したらブロックチェーンに書き込む方式？)
+  * 0xを利用してるプロジェクト(主にdex)はそこそこある
+  * dex作る場合にはかなり参考になるはずのプロジェクト
+  * https://0xproject.com/
+  * https://github.com/0xProject
+
+
 
 ## DEX関連プロジェクト(Ethereum以外も含む)
 
@@ -19,7 +27,10 @@
 * waves
   * オープンソースがかなり充実してるプロジェクト
   * waves platform上には15892 tokenがある
+  * Scala、TypeScript利用
+  * blockchainは独自実装？
   * https://docs.wavesplatform.com/
   * https://wavesplatform.com/
   * https://wavesplatform.com/developers
   * https://github.com/wavesplatform
+  * https://github.com/wavesplatform/Waves
