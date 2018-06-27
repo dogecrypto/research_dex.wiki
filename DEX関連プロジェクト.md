@@ -10,7 +10,6 @@
 * bitshare
   * grapheneベース
   * メジャー通貨のatomic swap可能
-  * https://bitshares.org/
   * win, mac, linuxアプリあり
   * かなり前からある取引所
   * Daniel Larimer
@@ -24,4 +23,3 @@
   * https://wavesplatform.com/
   * https://wavesplatform.com/developers
   * https://github.com/wavesplatform
-  * https://github.com/wavesplatform/
