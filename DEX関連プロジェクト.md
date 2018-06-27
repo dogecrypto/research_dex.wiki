@@ -44,6 +44,7 @@ dappradar利用するのもあり
 
 * forkdelta
   * etherdeltaのフォーク版
+  * 小規模プロジェクトなのが利点、ソース量が少ないので理解しやすい
   * https://github.com/forkdelta/
   * https://forkdelta.github.io/
 
