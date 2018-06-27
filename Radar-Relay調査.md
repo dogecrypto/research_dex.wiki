@@ -1,0 +1,13 @@
+## 概要
+
+* プロジェクトのUIが独特
+* 日本語への翻訳も対応してるコンテンツが複数あり
+
+## Smart Contract
+## API
+
+## link
+
+* https://support.radarrelay.com/en/support/home
+* https://developers.radarrelay.com/
+* https://app.radarrelay.com
