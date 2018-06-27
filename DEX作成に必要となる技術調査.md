@@ -39,6 +39,10 @@ airswap
 
 スマートコントラクトと連携するためのAPIの調査
 
+forkdelta
+
+* https://github.com/forkdelta/backend-replacement
+
 ## UI
 
 実際に取引する際のUIの調査
