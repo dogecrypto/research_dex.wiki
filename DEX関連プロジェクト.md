@@ -11,7 +11,6 @@
   * https://0xproject.com/
   * https://github.com/0xProject
 
-
 * bancor
   * 取引価格は自動計算
   * 取引所ではない
@@ -24,6 +23,31 @@
   * オフチェーン注文
   * https://www.airswap.io/
   * https://github.com/airswap
+
+* blocknet
+  * https://www.blocknet.co/
+
+* district0x
+  * https://district0x.io/
+
+* radar relay
+  * https://radarrelay.com/
+
+* erc dex
+  * https://ercdex.com/
+
+* ddex
+  * https://ddex.io/
+
+* open relay
+  * https://openrelay.xyz/
+
+* paradex
+  * https://paradex.io/
+
+* decent.exchange
+  * https://decent.exchange/
+
 
 ## DEX関連プロジェクト(Ethereum以外も含む)
 
