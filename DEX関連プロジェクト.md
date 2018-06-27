@@ -3,6 +3,8 @@
 
 * Etherscanのdex、Etherscanのtoken, Coinmarketcapのtokenあたりから調査していく
 
+## DEX関連プロジェクト
+
 ## 関連プロジェクト
 
 * bitshare
@@ -16,5 +18,10 @@
   * https://github.com/bitshares
 
 * waves
-  * 
-  * 
+  * オープンソースがかなり充実してるプロジェクト
+  * waves platform上には15892 tokenがある
+  * https://docs.wavesplatform.com/
+  * https://wavesplatform.com/
+  * https://wavesplatform.com/developers
+  * https://github.com/wavesplatform
+  * https://github.com/wavesplatform/
