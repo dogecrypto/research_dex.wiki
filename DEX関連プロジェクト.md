@@ -76,6 +76,8 @@ dappradar利用するのもあり
   * web walletはなかなかよさげ？
   * https://kyber.network/
   * https://github.com/kybernetwork
+  * https://github.com/KyberNetwork/smart-contracts
+  * https://github.com/KyberNetwork/KyberWallet
 
 
 * airswap
