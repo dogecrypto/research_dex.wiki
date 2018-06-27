@@ -35,4 +35,14 @@ airswap
 
 実際に取引する際のUIの調査
 
+
+## 作成方法検討
+
+SmartContract, API, UIについての考察
+
+SmartContractはEtherDeltaベースで良いか？
+* 
+
+UIはどうする？
+
 ## link
