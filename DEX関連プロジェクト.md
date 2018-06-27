@@ -2,6 +2,35 @@
 
 * Etherscanのdex、Etherscanのtoken, Coinmarketcapのtokenあたりから調査していく
 
+* https://coinmarketcap.com/tokens/
+* https://etherscan.io/tokens
+
+* https://etherscan.io/dextracker
+* https://etherscan.io/stat/dextracker
+
+### 統計データ
+
+* 4位のDDEX以外は1%未満
+
+```
+1	Ether Delta	3129644	59.7319%
+2	IDEX	1724353	32.9107%
+3	Bancor Network	167656	3.1999%
+4	DDEX	127994	2.4429%
+5	Radar Relay	38455	0.7339%
+6	Kyber Network	29635	0.5656%
+7	Airswap	12628	0.2410%
+8	Enclaves	6475	0.1236%
+9	TokenJar	668	0.0127%
+10	Paradex	638	0.0122%
+11	Shark Relay	619	0.0118%
+12	Tokenlon	486	0.0093%
+13	Erc dEX	178	0.0034%
+14	IDT Exchange	58	0.0011%
+```
+
+* https://etherscan.io/stat/dextracker
+
 ## DEX関連プロジェクト(Ethereumオンリー)
 
 * idex
@@ -14,6 +43,9 @@
   * etherdeltaのフォーク版
   * https://github.com/forkdelta/
   * https://forkdelta.github.io/
+
+* ethfinex
+  * https://www.ethfinex.com/
 
 * 0x
   * token rank 10
