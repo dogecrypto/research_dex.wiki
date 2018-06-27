@@ -42,6 +42,7 @@ airswap
 forkdelta
 
 * https://github.com/forkdelta/backend-replacement
+* https://github.com/forkdelta/backend-replacement/tree/master/docs/api
 
 ## UI
 
@@ -53,7 +54,8 @@ forkdelta
 SmartContract, API, UIについての考察
 
 SmartContractはEtherDeltaベースで良いか？
-* 
+
+APIはどうする？
 
 UIはどうする？
 
