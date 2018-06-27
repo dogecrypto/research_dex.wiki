@@ -57,6 +57,10 @@ forkdelta
 実際に取引する際のUIの調査
 
 
+## bot
+
+* https://github.com/etherdelta/bots
+
 ## 作成方法検討
 
 SmartContract, API, UIについての考察
