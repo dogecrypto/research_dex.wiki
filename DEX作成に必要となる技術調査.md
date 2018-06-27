@@ -10,11 +10,20 @@ Dexでは取引所はSmart Contract経由で行われる、それに関する各
 
 取引所のContractはExchangeという名前にするのが一般的
 
-* idex
+idex
 
-* forkdelta
+* https://etherscan.io/address/0x2a0c0dbecc7e4d658f48e01e3fa353f44050c208
 
-* bancor
+forkdelta
+
+* https://etherscan.io/address/0x8d12a197cb00d4747a1fe03395095ce2a5cc6819
+
+bancor
+
+airswap
+
+* https://etherscan.io/address/0x27054b13b1b798b345b591a4d22e6562d47ea75a
+* https://etherscan.io/address/0x8fd3121013a07c57f0d69646e86e7a4880b467b7
 
 ### link
 
