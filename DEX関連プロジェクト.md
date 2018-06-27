@@ -3,9 +3,9 @@
 
 * Etherscanのdex、Etherscanのtoken, Coinmarketcapのtokenあたりから調査していく
 
-## DEX関連プロジェクト
+## DEX関連プロジェクト(Ethereumオンリー)
 
-## 関連プロジェクト
+## DEX関連プロジェクト(Ethereum以外も含む)
 
 * bitshare
   * grapheneベース
