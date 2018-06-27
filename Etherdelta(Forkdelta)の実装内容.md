@@ -22,4 +22,8 @@ jQueryで頑張ってる
 
 * https://github.com/forkdelta/tokenbase
 
+## その他資料
+
+* https://www.reddit.com/r/ForkDelta
+
 ## Forkdeltaの動かし方
