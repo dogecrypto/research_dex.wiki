@@ -19,6 +19,10 @@
   * https://about.bancor.network/
   * https://github.com/bancorprotocol
 
+* kyber
+  * https://kyber.network/
+  * https://github.com/kybernetwork
+
 * airswap
   * オフチェーン注文
   * https://www.airswap.io/
