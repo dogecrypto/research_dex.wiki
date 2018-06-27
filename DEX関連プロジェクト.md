@@ -1,12 +1,15 @@
 ## 調査方法
 
 Etherscanのdex、Etherscanのtoken, Coinmarketcapのtokenあたりから調査していく
+dappradar利用するのもあり
 
 * https://coinmarketcap.com/tokens/
 * https://etherscan.io/tokens
 
 * https://etherscan.io/dextracker
 * https://etherscan.io/stat/dextracker
+
+* https://dappradar.com/
 
 ### 統計データ
 
