@@ -25,6 +25,7 @@ jQueryで頑張ってる
 ## Token Database
 
 * https://github.com/forkdelta/tokenbase
+* https://github.com/forkdelta/coinmarketcap-ethtoken-db
 
 ## その他資料
 
