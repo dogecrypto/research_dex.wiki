@@ -26,6 +26,7 @@
 
 * waves
   * オープンソースがかなり充実してるプロジェクト
+  * bitshareより活発な印象
   * waves platform上には15892 tokenがある
   * Scala、TypeScript利用
   * blockchainは独自実装？
