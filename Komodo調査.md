@@ -25,13 +25,20 @@ UI関連が役に立つかも
 
 * https://github.com/lukechilds/docker-barterdex-api
 
-## 動かし方
+## ドキュメント
+
 
 ### API
-* https://github.com/lukechilds/docker-barterdex-api
 
-dockerを利用したAPIの動かし方
+#### API概要
+
+* https://github.com/KomodoPlatform/KomodoPlatform/wiki/BarterDEX-API-Summary-by-Category
+
+#### dockerを利用したAPIの動かし方
 
 ```
 docker run -e PASSPHRASE="secure passphrase" -p 127.0.0.1:7783:7783 lukechilds/barterdex-api
 ```
+
+* link
+  * https://github.com/lukechilds/docker-barterdex-api
