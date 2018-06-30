@@ -5,10 +5,10 @@ dexの有力プロジェクトであるwavesの調査
 * dex実装に必要となる各種プロジェクトはほぼ公開している
 * UIはAngular利用
 
-* https://wavesplatform.com/
-* https://github.com/wavesplatform
-
-* https://docs.wavesplatform.com/
+* link 
+  * https://wavesplatform.com/
+  * https://github.com/wavesplatform
+  * https://docs.wavesplatform.com/
 
 ## 各種プロジェクト
 
