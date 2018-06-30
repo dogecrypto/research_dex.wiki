@@ -1,4 +1,4 @@
-## wavesplatform
+## 概要
 
 dexの有力プロジェクトであるwavesの調査
 * ether関連のみならずbtcなども対応している
