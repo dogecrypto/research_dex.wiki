@@ -1,6 +1,7 @@
 ## 概要
 
 UI関連が役に立つかも
+レポジトリが色んなとこに分散しすぎ
 
 * https://komodoplatform.com
 * https://komodoplatform.com/decentralized-exchange/
@@ -29,9 +30,11 @@ UI関連が役に立つかも
 
 * https://github.com/jl777/SuperNET
 
-
 * https://github.com/hyperdexapp/hyperdex
   * desktop app for barterdex
+
+* https://github.com/pbca26/agama-web
+  * wallet
 
 ## ドキュメント
 
