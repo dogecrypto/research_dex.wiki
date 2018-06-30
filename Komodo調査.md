@@ -23,4 +23,15 @@ UI関連が役に立つかも
 
 * https://github.com/KomodoPlatform/EasyDEX-GUI
 
-## ドキュメント
+* https://github.com/lukechilds/docker-barterdex-api
+
+## 動かし方
+
+### API
+* https://github.com/lukechilds/docker-barterdex-api
+
+dockerを利用したAPIの動かし方
+
+```
+docker run -e PASSPHRASE="secure passphrase" -p 127.0.0.1:7783:7783 lukechilds/barterdex-api
+```
