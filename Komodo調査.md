@@ -1,11 +1,23 @@
 ## 概要
 
+UI関連が役に立つかも
 
-* https://github.com/KomodoPlatform
+* https://komodoplatform.com
+* https://komodoplatform.com/decentralized-exchange/
 * https://github.com/KomodoPlatform
 
 ## ライブラリ
 
 * https://github.com/KomodoPlatform/BarterDEX
+  * MIT 
+  * https://github.com/KomodoPlatform/BarterDEX 
+
 * https://github.com/KomodoPlatform/Agama
+  * Desktop App for SuperNET DAPPs 
+
+* https://github.com/KomodoPlatform/marketmaker-cli
+  * CLI TOOL
+  * MarketMaker (barterDEX) Command-Line Interface 
+  * ```This application is a CLI front-end to marketmaker API (barterDEX). It builds a JSON requests based on given arguments and display the results returned by the marketmaker (MM) back-end.```
+
 * https://github.com/KomodoPlatform/EasyDEX-GUI
