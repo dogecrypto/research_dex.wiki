@@ -10,3 +10,10 @@
 ```
 
 ## 各種コマンド
+
+```
+docker ps
+
+```
+
+## docker-compose
