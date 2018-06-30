@@ -100,16 +100,20 @@ dappradar利用するのもあり
 * district0x
   * token rank 153
   * oasis dexとかとも関連あり
+  * clojure大好き
   * https://district0x.io/
-
+  * https://github.com/district0x
 
 * ddex
+  * dex
   * オープンソースプロジェクトは少なめ
   * https://ddex.io/
   * https://github.com/ddexnet
 
 * radar relay
   * 0x利用
+  * SDK, bot, APIなど
+  * relay実装はなし、UIも
   * https://radarrelay.com/
   * https://github.com/RadarRelay
 
