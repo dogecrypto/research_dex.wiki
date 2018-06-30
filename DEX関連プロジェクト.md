@@ -157,9 +157,11 @@ dappradar利用するのもあり
   * coin rank 42
   * オープンソースがかなり充実してるプロジェクト
   * bitshareより活発な印象
+  * 取引所作る際には一番参考になりそう
   * waves platform上には15892 tokenがある
   * Scala、TypeScript利用
   * blockchainは独自実装？
+  * 
   * https://docs.wavesplatform.com/
   * https://wavesplatform.com/
   * https://wavesplatform.com/developers
