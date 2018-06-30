@@ -119,4 +119,12 @@ We recommend creating an [API Key][sg2] instead of using your SendGrid username 
 
 * link 
   * https://github.com/NodeBB/NodeBB
+  * https://github.com/tootsuite/mastodon
   * https://github.com/topics/forum
+  * https://github.com/topics/bbs
+  * https://github.com/topics/community
+  * https://github.com/topics/discussion
+  * https://github.com/topics/social-network
+  * https://github.com/topics/sns
+  * https://github.com/topics/activitypub
+  * https://github.com/topics/community
