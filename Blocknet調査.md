@@ -2,6 +2,8 @@
 
 ![Pivx](https://github.com/BlocknetDX/BlockDX)ベースのノード利用
 
+人気はあまりない
+
 11レポジトリ
 
 * https://www.blocknet.co/
