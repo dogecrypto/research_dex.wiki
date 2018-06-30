@@ -6,12 +6,16 @@
   * 11レポジトリ
   * 2014年から開発
   * Centralized Exchange
-  * Tutorial: https://github.com/BlocknetDX/blocknet-docs/blob/master/blocknetDXtrader-setup.md
+
 
 * link 
   * https://www.blocknet.co/
   * https://api.blocknet.co/
   * https://github.com/BlocknetDX/blocknet-docs/blob/master/blocknetDXtrader-setup.md
+  * Tutorial: https://github.com/BlocknetDX/blocknet-docs/blob/master/blocknetDXtrader-setup.md
+  * https://steemit.com/@theblocknet
+  * https://medium.com/@theblocknetchannel
+  * https://www.reddit.com/r/theblocknet/
 
 ## ライブラリ
 
