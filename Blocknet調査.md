@@ -1,10 +1,10 @@
 ## 概要
 
-![Pivx](https://github.com/BlocknetDX/BlockDX)ベースのノード利用
-
-人気はあまりない
-
-11レポジトリ
+* 要約
+  * ![Pivx](https://github.com/BlocknetDX/BlockDX)ベースのノード利用
+  * 人気はあまりない
+  * 11レポジトリ
+  * 2014年から開発
 
 * https://www.blocknet.co/
 * https://api.blocknet.co/
