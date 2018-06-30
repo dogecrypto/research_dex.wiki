@@ -8,7 +8,11 @@ dexの有力プロジェクトであるwavesの調査
 * https://wavesplatform.com/
 * https://github.com/wavesplatform
 
+* https://docs.wavesplatform.com/
+
 ## 各種プロジェクト
+
+https://wavesplatform.com/developers
 
 * blockchain
   * https://github.com/wavesplatform/Waves
