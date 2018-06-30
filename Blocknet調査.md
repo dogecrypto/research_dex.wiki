@@ -14,7 +14,8 @@
   * node
 
 * https://github.com/BlocknetDX/blockdx-ui
-  * UI
+  * UI  
+  * Ansible製
 
 * https://github.com/BlocknetDX/dockerimages
   * docker
@@ -31,3 +32,18 @@ docker run -d --name=snode -p 41412:41412 blocknetdx/servicenode:3.9.22
 ```
 
 ### GUI
+
+This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 1.4.1.
+
+Start the dev server:
+`npm start`
+
+Navigate to `http://localhost:4200/`. The app will automatically reload if you change any of the source files.
+
+To run with the Mock (in-memory) API, run `npm start -- -e="mock"`.
+
+
+`npm run start-app`
+
+
+* https://github.com/BlocknetDX/blockdx-ui
