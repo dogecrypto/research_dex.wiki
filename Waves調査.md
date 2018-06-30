@@ -23,6 +23,7 @@ https://wavesplatform.com/developers
     * swagger doc
     * https://api.wavesplatform.com/v0/
     * https://api.testnet.wavesplatform.com/v0/docs/
+  * https://docs.wavesplatform.com/development-and-api/dex-api/matcher.html
 
 * GUI
   * かなり良い
@@ -39,6 +40,7 @@ https://wavesplatform.com/developers
 * explorer
   * https://github.com/wavesplatform/WavesExplorerLite
   * https://testnet.wavesexplorer.com/
+  * https://wavesexplorer.com/
 
 ## ライブラリ
 
