@@ -34,6 +34,7 @@ https://wavesplatform.com/developers
     * https://github.com/wavesplatform/WavesGUI/tree/old-client
 
 * Smart Contract
+  * https://docs.wavesplatform.com/technical-details/waves-contracts-language-description.html
 
 * explorer
   * https://github.com/wavesplatform/WavesExplorerLite
