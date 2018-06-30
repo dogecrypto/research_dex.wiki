@@ -1,9 +1,9 @@
 ## 概要
 
-dexの有力プロジェクトであるwavesの調査
-* ether関連のみならずbtcなども対応している
-* dex実装に必要となる各種プロジェクトはほぼ公開している
-* UIはAngular利用
+* dexの有力プロジェクトであるwavesの調査
+  * ether関連のみならずbtcなども対応している
+  * dex実装に必要となる各種プロジェクトはほぼ公開している
+  * UIはAngular利用
 
 * link 
   * https://wavesplatform.com/
