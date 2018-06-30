@@ -139,7 +139,6 @@ dappradar利用するのもあり
 * decent.exchange
   * https://decent.exchange/
 
-
 ## DEX関連プロジェクト(Ethereum以外も含む)
 
 * bitshare
@@ -170,6 +169,14 @@ dappradar利用するのもあり
   * http://dev.pywaves.org/generators/
   * https://coinmarketcap.com/currencies/waves/
 
+
+* loopring
+  * rank 58
+  * 0xに近い？
+  * チャイナ
+  * https://loopring.org/
+  * The protocol for decentralized token exchange.
+
 * komodo
   * rank 61
   * dex related project?
@@ -182,3 +189,22 @@ dappradar利用するのもあり
   * coin rank 114
   * https://www.blocknet.co/
   * https://coinmarketcap.com/currencies/blocknet/
+
+* airswap
+  * token rank 151
+  * オフチェーン注文
+  * https://etherscan.io/token/0x27054b13b1b798b345b591a4d22e6562d47ea75a#readContract
+  * https://www.airswap.io/
+  * https://github.com/airswap
+
+* district0x
+  * token rank 153
+  * oasis dexとかとも関連あり
+  * clojure大好き
+  * https://district0x.io/
+  * https://github.com/district0x
+
+## UI関連
+
+* https://github.com/openledger/graphene-ui
+* https://github.com/cryptonomex/graphene-ui
