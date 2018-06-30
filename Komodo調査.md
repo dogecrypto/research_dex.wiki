@@ -10,6 +10,8 @@ UI関連が役に立つかも
 * https://github.com/hyperdexapp
   * 実装がとてもよいトレード関連のGUIアプリ
 
+* http://docs.supernet.org/
+
 ## ライブラリ
 
 * https://github.com/KomodoPlatform/BarterDEX
