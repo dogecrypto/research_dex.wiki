@@ -7,6 +7,7 @@ UI関連が役に立つかも
 * https://github.com/KomodoPlatform
 * https://github.com/KomodoPlatform/KomodoPlatform/wiki
 * https://github.com/hyperdexapp
+  * 実装がとてもよいGUIアプリ
 
 ## ライブラリ
 
