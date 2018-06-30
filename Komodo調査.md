@@ -61,6 +61,14 @@ docker run -e PASSPHRASE="secure passphrase" -p 127.0.0.1:7783:7783 lukechilds/b
 * link
   * https://github.com/lukechilds/docker-barterdex-api
 
+### Node
+
+* https://github.com/KomodoPlatform/komodo/wiki/Setup-Komodo-Notary-Node
+
 ### GUI
 
+* https://github.com/hyperdexapp
+
 #### GUIの動かし方
+
+* 
