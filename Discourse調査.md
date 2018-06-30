@@ -1,6 +1,14 @@
 ## 概要
 
-仮想通貨プロジェクトでよく使われるdiscourseの調査
+* 要約
+  * 仮想通貨プロジェクトでよく使われるdiscourseの調査
+  * GPL
+
+* link
+  * https://www.discourse.org/
+  * https://github.com/discourse/discourse
+  * https://github.com/topics/forum
+
 
 ### 使い方
 
@@ -14,3 +22,9 @@
 * docker
 * aws
 * mail server
+
+## 関連プロジェクト
+
+* link 
+  * https://github.com/NodeBB/NodeBB
+  * https://github.com/topics/forum
