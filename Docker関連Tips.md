@@ -7,7 +7,10 @@
   * https://docs.docker.com/
   * https://hub.docker.com/
   * https://github.com/wsargent/docker-cheat-sheet
+  * https://medium.com/statuscode/dockercheatsheet-9730ce03630d
   * https://www.docker.com/sites/default/files/Docker_CheatSheet_08.09.2016_0.pdf
+  * https://devhints.io/docker
+  * https://github.com/eon01/DockerCheatSheet
 
 ## 基本的な使い方
 
