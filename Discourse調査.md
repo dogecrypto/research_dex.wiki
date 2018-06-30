@@ -119,6 +119,8 @@ We recommend creating an [API Key][sg2] instead of using your SendGrid username 
 
 * link 
   * https://github.com/NodeBB/NodeBB
+  * https://flarum.org/
+  * https://github.com/flarum/flarum/
   * https://github.com/tootsuite/mastodon
   * https://github.com/topics/forum
   * https://github.com/topics/bbs
