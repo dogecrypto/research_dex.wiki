@@ -6,6 +6,7 @@ UI関連が役に立つかも
 * https://komodoplatform.com/decentralized-exchange/
 * https://github.com/KomodoPlatform
 * https://github.com/KomodoPlatform/KomodoPlatform/wiki
+* https://github.com/hyperdexapp
 
 ## ライブラリ
 
@@ -26,6 +27,10 @@ UI関連が役に立つかも
 * https://github.com/lukechilds/docker-barterdex-api
 
 * https://github.com/jl777/SuperNET
+
+
+* https://github.com/hyperdexapp/hyperdex
+  * desktop app for barterdex
 
 ## ドキュメント
 
