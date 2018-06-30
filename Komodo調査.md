@@ -5,6 +5,7 @@ UI関連が役に立つかも
 * https://komodoplatform.com
 * https://komodoplatform.com/decentralized-exchange/
 * https://github.com/KomodoPlatform
+* https://github.com/KomodoPlatform/KomodoPlatform/wiki
 
 ## ライブラリ
 
