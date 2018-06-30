@@ -1,12 +1,40 @@
 ## wavesplatform
 
 dexの有力プロジェクトであるwavesの調査
-ether関連のみならずbtcなども対応している
+* ether関連のみならずbtcなども対応している
+* dex実装に必要となる各種プロジェクトはほぼ公開している
+* UIはAngular利用
 
 * https://wavesplatform.com/
 * https://github.com/wavesplatform
 
-## ライブラリ
+## 各種プロジェクト
 
+* blockchain
+  * https://github.com/wavesplatform/Waves
+
+* API
+  * https://github.com/wavesplatform/waves-api
+  * https://github.com/wavesplatform/data-service
+    * swagger doc
+    * https://api.wavesplatform.com/v0/
+    * https://api.testnet.wavesplatform.com/v0/docs/
+
+* GUI
+  * かなり良い
+  * wallet管理、tradeその他諸々実行可能
+  * 他プロジェクトでも使えそう、angular製
+  * https://github.com/wavesplatform/WavesGUI
+  * https://beta.wavesplatform.com/
+  * GUI Old
+    * https://github.com/wavesplatform/WavesGUI/tree/old-client
+
+* Smart Contract
+
+* explorer
+  * https://github.com/wavesplatform/WavesExplorerLite
+  * https://testnet.wavesexplorer.com/
+
+## ライブラリ
 
 ## Wavesの動かし方
