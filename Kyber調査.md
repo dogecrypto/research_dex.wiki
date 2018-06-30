@@ -5,6 +5,7 @@
   * dex？のkyber network調査
   * オンラインウォレットのクオリティが結構いい感じ
   * gift, imtoken, trust, melonport, toshiもpowered by kyberっぽい
+  * 16レポジトリ
 
 * link 
   * https://kyber.network/
