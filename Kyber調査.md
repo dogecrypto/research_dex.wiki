@@ -1,12 +1,19 @@
 ## 概要
 
-dex？のkyber network調査
 
-オンラインウォレットのクオリティが結構いい感じ
+* 要約
+  * dex？のkyber network調査
+  * オンラインウォレットのクオリティが結構いい感じ
+  * gift, imtoken, trust, melonport, toshiもpowered by kyberっぽい
 
 * link 
   * https://kyber.network/
   * https://github.com/kybernetwork
+  * https://kyber.network/#kyber-developer
+  * https://kyber.network/swap
+  * https://kyber.network/about/knc
+  * https://www.reddit.com/r/kybernetwork/
+  * https://blog.kyber.network/
 
 ## ライブラリ
 
