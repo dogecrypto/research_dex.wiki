@@ -15,9 +15,35 @@
 
 ## 基本的な使い方
 
+* docker runが基本コマンド
+  * https://docs.docker.com/engine/reference/run/
+
 ```bash
+docker container run --name infinite -it -p 3000:80 -v ${PWD}:/data ubuntu:latest
+
+> Start an ubuntu:latest image
+> Bind the port 80 from the CONTAINER to port 3000 on the HOST
+> Mount the current directory to /data on the CONTAINER
+> Note: on windows you have to change -v ${PWD}:/data to -v "C:\Data":/data
 
 ```
+
+```
+In foreground mode (the default when -d is not specified), docker run can start the process in the container and attach the console to the process’s standard input, output, and standard error. It can even pretend to be a TTY (this is what most command line executables expect) and pass along signals. All of that is configurable:
+
+-a=[]           : Attach to `STDIN`, `STDOUT` and/or `STDERR`
+-t              : Allocate a pseudo-tty
+--sig-proxy=true: Proxy all received signals to the process (non-TTY mode only)
+-i              : Keep STDIN open even if not attached
+
+If you do not specify -a then Docker will attach to both stdout and stderr . You can specify to which of the three standard streams (STDIN, STDOUT, STDERR) you’d like to connect instead, as in:
+
+$ docker run -a stdin -a stdout -i -t ubuntu /bin/bash
+
+For interactive processes (like a shell), you must use -i -t together in order to allocate a tty for the container process. -i -t is often written -it as you’ll see in later examples. Specifying -t is forbidden when the client is receiving its standard input from a pipe, as in:
+```
+
+* https://docs.docker.com/engine/reference/run/#foreground
 
 ## 各種コマンド
 
