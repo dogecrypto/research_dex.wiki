@@ -15,6 +15,7 @@
   * https://kyber.network/about/knc
   * https://www.reddit.com/r/kybernetwork/
   * https://blog.kyber.network/
+  * https://www.reddit.com/r/kybernetwork/comments/7gksvk/new_to_kyber_network_start_here_faq/
 
 ## ライブラリ
 
