@@ -104,6 +104,12 @@ dappradar利用するのもあり
   * https://district0x.io/
   * https://github.com/district0x
 
+* openledger
+  * graphene-ui、bitshare ui使っている
+  * bitshare利用？
+  * https://openledger.info/
+  * https://github.com/openledger
+
 * ddex
   * dex
   * オープンソースプロジェクトは少なめ
@@ -148,6 +154,7 @@ dappradar利用するのもあり
   * win, mac, linuxアプリあり
   * かなり前からある取引所
   * Daniel Larimer関連プロジェクト
+  * このUI使ってるところが多い
   * https://bitshares.org
   * https://github.com/bitshares
   * https://coinmarketcap.com/currencies/bitshares/
