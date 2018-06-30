@@ -8,5 +8,24 @@
 
 ## ライブラリ
 
+* https://github.com/BlocknetDX/BlockDX
+  * node
+
 * https://github.com/BlocknetDX/blockdx-ui
   * UI
+
+* https://github.com/BlocknetDX/dockerimages
+  * docker
+  * https://hub.docker.com/u/blocknetdx/
+
+## ドキュメント
+
+### ノードの動かし方
+
+* docker使うとよい
+
+```
+docker run -d --name=snode -p 41412:41412 blocknetdx/servicenode:3.9.22
+```
+
+### GUI
