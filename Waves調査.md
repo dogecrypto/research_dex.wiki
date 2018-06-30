@@ -1,14 +1,20 @@
 ## 概要
 
-* dexの有力プロジェクトであるwavesの調査
+* 要約
+  * dexの有力プロジェクト
   * ether関連のみならずbtcなども対応している
   * dex実装に必要となる各種プロジェクトはほぼ公開している
   * UIはAngular利用
+  * レポジトリは39と多い、開発も活発
 
 * link 
   * https://wavesplatform.com/
   * https://github.com/wavesplatform
   * https://docs.wavesplatform.com/
+  * https://www.reddit.com/r/Wavesplatform/
+  * https://blog.wavesplatform.com/
+  * https://twitter.com/wavesplatform
+  * https://www.facebook.com/wavesplatform
 
 ## 各種プロジェクト
 
