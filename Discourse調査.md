@@ -136,3 +136,4 @@ We recommend creating an [API Key][sg2] instead of using your SendGrid username 
 * link   
   * https://www.slant.co/options/2789/alternatives/~discourse-alternatives
   * https://alternativeto.net/software/discourse/
+  * https://stackshare.io/discourse
