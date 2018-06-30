@@ -170,6 +170,14 @@ dappradar利用するのもあり
   * http://dev.pywaves.org/generators/
   * https://coinmarketcap.com/currencies/waves/
 
+* komodo
+  * rank 61
+  * dex related project?
+  * Zcashからフォークされたコインで匿名性が高く、世界で初めてアトミックスワップの実装に取り組んだ仮想通貨です。
+  * オープンソースが充実している
+  * https://komodoplatform.com/
+  * https://github.com/KomodoPlatform
+
 * blocknet
   * coin rank 114
   * https://www.blocknet.co/
