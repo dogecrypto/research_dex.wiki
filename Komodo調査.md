@@ -34,12 +34,17 @@ UI関連が役に立つかも
 
 ## ドキュメント
 
+### インストール
+
+* https://github.com/KomodoPlatform/KomodoPlatform/wiki/Installing-and-Using-Komodo-Platform-(barterDEX)
 
 ### API
 
 #### API概要
 
 * https://github.com/KomodoPlatform/KomodoPlatform/wiki/BarterDEX-API-Summary-by-Category
+
+
 
 #### dockerを利用したAPIの動かし方
 
