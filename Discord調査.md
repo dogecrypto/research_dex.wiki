@@ -19,6 +19,8 @@
 
 ニュース、仮想通貨系中心に、意外とカテゴリごとに情報がまとまっていない。。。
 
+Auraのチャンネルにいる仮想通貨系ボット探す？ Blocky、Crypto trade bot、Botcoinsなどなど
+
 * https://github.com/ReKTDevlol/NekoBot
   * 猫ボット、コマンド豊富
 
