@@ -147,3 +147,4 @@ Heroku, AWS, GCPあたりへのデプロイ方法調査する？
   * https://www.slant.co/options/2789/alternatives/~discourse-alternatives
   * https://alternativeto.net/software/discourse/
   * https://stackshare.io/discourse
+  * https://github.com/topics/bulletin-board
