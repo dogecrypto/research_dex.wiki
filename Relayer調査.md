@@ -6,3 +6,4 @@
 
 * https://amadeusrelay.org/
   * https://github.com/AmadeusRelay
+  * https://github.com/AmadeusRelay/AmadeusRelayFrontend
