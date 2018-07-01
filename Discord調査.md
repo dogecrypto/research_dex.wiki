@@ -10,12 +10,13 @@
 
 * discordにニュース系のボットがあまりいないのは仕様っぽいな、設定するのがめんどうだし。
 
+* 画像関係のボットはどう？
+
 ## bot
 
 * discordjsを利用すると良さそう
 
 ### プロジェクト
-
 
 * link 
   * https://github.com/discordjs/discord.js/
