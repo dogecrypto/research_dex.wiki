@@ -19,9 +19,15 @@
 
 ニュース、仮想通貨系中心に
 
+* https://github.com/ReKTDevlol/NekoBot
+  * 猫ボット、コマンド豊富
+
+* 
+
 * link
   * https://discordbots.org/list/top
   * https://discordbots.org/list/certified
+  * https://botlist.co
 
 ### botの作り方
 
