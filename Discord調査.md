@@ -2,6 +2,10 @@
 
 主にbotなどの調査、IRC botとかも使える？
 
+### 調査ワード
+
+* discord, bot, news, crypto などなど
+
 ## bot
 
 * discordjsを利用すると良さそう
