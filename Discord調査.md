@@ -74,6 +74,15 @@ Auraのチャンネルにいる仮想通貨系ボット探す？ Blocky、Crypto
   * https://discord.js.org/#/docs/main/stable/general/welcome
   * https://github.com/topics/discord-bot?o=desc&s=stars
 
+#### News関連ボットの仕様について
+
+予想では数分 ~ 数時間おきにデータクローリングしてきて出力するだけだね。
+
+```
+!news day 
+!news 1h
+```
+
 #### article
 
 * link
