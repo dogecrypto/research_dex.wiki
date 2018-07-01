@@ -37,6 +37,9 @@ Auraのチャンネルにいる仮想通貨系ボット探す？ Blocky、Crypto
   * https://github.com/oyed/butler
   * 採用
 
+* https://discordbots.org/bot/431646320621781002
+  * http://www.seems-legit.com
+
 * link
   * https://discordbots.org/list/top
   * https://discordbots.org/list/certified
