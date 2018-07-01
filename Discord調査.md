@@ -35,6 +35,7 @@ Auraのチャンネルにいる仮想通貨系ボット探す？ Blocky、Crypto
   * butler 
   * 仮想通貨系ボット　
   * https://github.com/oyed/butler
+  * 採用
 
 * link
   * https://discordbots.org/list/top
