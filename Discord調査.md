@@ -6,6 +6,10 @@
 
 * discord, bot, news, crypto などなど
 
+* discordにあまりこだわらなくてもいいかも
+
+* discordにニュース系のボットがあまりいないのは仕様っぽいな、設定するのがめんどうだし。
+
 ## bot
 
 * discordjsを利用すると良さそう
