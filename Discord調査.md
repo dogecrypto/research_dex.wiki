@@ -26,6 +26,7 @@ Auraのチャンネルにいる仮想通貨系ボット探す？ Blocky、Crypto
 
 * https://discordbots.org/bot/blocky
   * blocy
+  * freeじゃないっぽいね
 
 * https://discordbots.org/bot/353373501274456065
   * coinmarket
