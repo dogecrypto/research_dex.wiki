@@ -27,7 +27,7 @@
 * link
   * https://discordbots.org/list/top
   * https://discordbots.org/list/certified
-  * https://botlist.co
+  * https://botlist.co/platforms/discord
 
 ### botの作り方
 
