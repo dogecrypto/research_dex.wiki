@@ -7,3 +7,8 @@
 ### プロジェクト
 
 ### botの作り方
+
+
+### document
+
+* https://discordapp.com/developers/docs/intro
