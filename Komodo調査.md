@@ -17,6 +17,7 @@ Wikiの説明が結構詳しい
   * http://docs.supernet.org/
   * https://support.supernet.org/support/home
   * https://github.com/KomodoPlatform/KomodoPlatform/wiki/Installing-and-Using-Komodo-Platform-(barterDEX)
+  * https://dexstats.info/
 
 ## ライブラリ
 
