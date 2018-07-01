@@ -16,6 +16,7 @@ Wikiの説明が結構詳しい
     * React製
   * http://docs.supernet.org/
   * https://support.supernet.org/support/home
+  * https://github.com/KomodoPlatform/KomodoPlatform/wiki/Installing-and-Using-Komodo-Platform-(barterDEX)
 
 ## ライブラリ
 
