@@ -39,6 +39,8 @@ Auraのチャンネルにいる仮想通貨系ボット探す？ Blocky、Crypto
 
 * https://discordbots.org/bot/431646320621781002
   * http://www.seems-legit.com
+  * http://www.seems-legit.com/add-bot/
+  * 採用
 
 * link
   * https://discordbots.org/list/top
