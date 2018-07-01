@@ -8,19 +8,31 @@
 
 ### プロジェクト
 
-* https://github.com/discordjs/discord.js/
-* https://discord.js.org/#/
-* https://github.com/reactiflux/discord-irc
+
+* link 
+  * https://github.com/discordjs/discord.js/
+  * https://discord.js.org/#/
+  * https://github.com/reactiflux/discord-irc
+
+
+### 参考になるボット
+
+
+* link
+  * https://discordbots.org/list/top
 
 ### botの作り方
 
-* https://discord.js.org/#/docs/main/stable/examples/greeting
-* https://discord.js.org/#/docs/main/stable/general/welcome
+
+* link 
+  * https://discord.js.org/#/docs/main/stable/examples/greeting
+  * https://discord.js.org/#/docs/main/stable/general/welcome
 
 #### article
 
-* https://discord.js.org/#/docs/main/stable/general/welcome
-* https://medium.com/@gregjwww/how-to-build-a-discord-bot-6c5b612c651
+* link
+  * https://discord.js.org/#/docs/main/stable/general/welcome  
+  * https://medium.com/@gregjwww/how-to-build-a-discord-bot-6c5b612c651
 
 ### document
 
