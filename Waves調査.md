@@ -55,3 +55,6 @@ https://wavesplatform.com/developers
 ## ドキュメント
 
 * https://docs.wavesplatform.com/
+
+* https://docs.wavesplatform.com/development-and-api/
+  * development
