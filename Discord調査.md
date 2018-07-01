@@ -19,15 +19,17 @@
 
 ニュース、仮想通貨系中心に
 
+意外とカテゴリごとに情報がまとまっていない。。。
+
 * https://github.com/ReKTDevlol/NekoBot
   * 猫ボット、コマンド豊富
-
-* 
 
 * link
   * https://discordbots.org/list/top
   * https://discordbots.org/list/certified
   * https://botlist.co/platforms/discord
+  * https://botlist.co/bots/filter?category=29&platform=
+  * https://botlist.co/bots/filter?category=24&platform=
 
 ### botの作り方
 
