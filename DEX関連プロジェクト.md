@@ -10,7 +10,9 @@ dappradar利用するのもあり
   * https://etherscan.io/stat/dextracker
   * https://dappradar.com/
   * https://github.com/distribuyed/index
+    * dexの完全なるまとめ
   * https://github.com/evbots/dex-protocols
+    * プロトコルまとめ
   * https://github.com/Overtorment/awesome-smart-contracts
   * https://github.com/john-light/decentralized-marketplaces
 
