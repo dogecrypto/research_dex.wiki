@@ -31,8 +31,9 @@ Auraのチャンネルにいる仮想通貨系ボット探す？ Blocky、Crypto
   * coinmarket
 
 * https://discordbots.org/bot/395189067719114752
-  * butter 
+  * butler 
   * 仮想通貨系ボット　
+  * https://github.com/oyed/butler
 
 * link
   * https://discordbots.org/list/top
@@ -53,6 +54,7 @@ Auraのチャンネルにいる仮想通貨系ボット探す？ Blocky、Crypto
 * link
   * https://discord.js.org/#/docs/main/stable/general/welcome  
   * https://medium.com/@gregjwww/how-to-build-a-discord-bot-6c5b612c651
+  * https://github.com/meew0/discord-bot-best-practices
 
 ### document
 
