@@ -3,13 +3,13 @@
 Etherscanのdex、Etherscanのtoken, Coinmarketcapのtokenあたりから調査していく
 dappradar利用するのもあり
 
-* https://coinmarketcap.com/tokens/
-* https://etherscan.io/tokens
-
-* https://etherscan.io/dextracker
-* https://etherscan.io/stat/dextracker
-
-* https://dappradar.com/
+* link
+  * https://coinmarketcap.com/tokens/
+  * https://etherscan.io/tokens
+  * https://etherscan.io/dextracker
+  * https://etherscan.io/stat/dextracker
+  * https://dappradar.com/
+  * https://github.com/distribuyed/index
 
 ### 統計データ
 
