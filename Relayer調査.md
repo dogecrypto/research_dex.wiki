@@ -4,6 +4,9 @@
 
 ## プロジェクト
 
+* https://github.com/NoteGio/openrelay
+  * https://github.com/NoteGio/openrelay/issues/9
+
 * https://amadeusrelay.org/
   * https://github.com/AmadeusRelay
   * https://github.com/AmadeusRelay/AmadeusRelayFrontend
