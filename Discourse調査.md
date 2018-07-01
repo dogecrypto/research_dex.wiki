@@ -117,6 +117,8 @@ Heroku, AWS, GCPあたりへのデプロイ方法調査する？
 * link
   * https://www.digitalocean.com/community/tutorials/how-to-install-discourse-on-ubuntu-14-04
   * https://cloud.google.com/community/tutorials/setting-up-ruby-discourse
+  * https://medium.com/@dapseen/deploy-discourse-on-google-app-engine-in-10-minutes-48e3ac1ef9ba
+    * google app engineのlauncher使うのもよさそう
 
 * Amazon VPC使うとよさそう、Ansibleと連携して
 
