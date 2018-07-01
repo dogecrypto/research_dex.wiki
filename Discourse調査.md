@@ -10,6 +10,7 @@
   * https://github.com/topics/forum
   * https://blog.discourse.org/
   * https://meta.discourse.org/
+  * https://try.discourse.org/
 
 ### 使い方
 
