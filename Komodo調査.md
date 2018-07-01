@@ -3,15 +3,15 @@
 UI関連が役に立つかも
 レポジトリが色んなとこに分散しすぎ
 
-* https://komodoplatform.com
-* https://komodoplatform.com/decentralized-exchange/
-* https://github.com/KomodoPlatform
-* https://github.com/KomodoPlatform/KomodoPlatform/wiki
-* https://github.com/hyperdexapp
-  * 実装がとてもよいトレード関連のGUIアプリ
-  * React製
-
-* http://docs.supernet.org/
+* link 
+  * https://komodoplatform.com
+  * https://komodoplatform.com/decentralized-exchange/
+  * https://github.com/KomodoPlatform
+  * https://github.com/KomodoPlatform/KomodoPlatform/wiki
+  * https://github.com/hyperdexapp
+    * 実装がとてもよいトレード関連のGUIアプリ
+    * React製
+  * http://docs.supernet.org/
 
 ## ライブラリ
 
