@@ -107,6 +107,8 @@ We recommend creating an [API Key][sg2] instead of using your SendGrid username 
 
 ### 色々なデプロイ方法
 
+Heroku, AWS, GCPあたりへのデプロイ方法調査する？
+
 * ansible
 * docker
 * aws
