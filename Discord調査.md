@@ -17,7 +17,7 @@
   * https://github.com/discordjs/discord.js/
   * https://discord.js.org/#/
   * https://github.com/reactiflux/discord-irc
-
+  * https://github.com/jacc/awesome-discord
 
 ### 参考になるボット
 
