@@ -55,6 +55,7 @@ Auraのチャンネルにいる仮想通貨系ボット探す？ Blocky、Crypto
 ### サーバー
 
 * https://discordbots.org/servers
+* https://discordhub.com/servers/list
 
 ### botの作り方
 
