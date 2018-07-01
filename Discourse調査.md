@@ -115,6 +115,8 @@ We recommend creating an [API Key][sg2] instead of using your SendGrid username 
 * link
   * https://www.digitalocean.com/community/tutorials/how-to-install-discourse-on-ubuntu-14-04
 
+* Amazon VPC使うとよさそう、Ansibleと連携して
+
 ## 関連プロジェクト
 
 * link 
