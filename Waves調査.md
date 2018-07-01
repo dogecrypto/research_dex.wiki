@@ -56,5 +56,5 @@ https://wavesplatform.com/developers
 
 * https://docs.wavesplatform.com/
 
-* https://docs.wavesplatform.com/development-and-api/
-  * development
+* https://docs.wavesplatform.com/development-and-api/examples/trading-bot.html
+  * trading bot
