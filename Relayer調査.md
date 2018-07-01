@@ -7,3 +7,4 @@
 * https://amadeusrelay.org/
   * https://github.com/AmadeusRelay
   * https://github.com/AmadeusRelay/AmadeusRelayFrontend
+  * https://kovan.amadeusrelay.org/api-docs/
