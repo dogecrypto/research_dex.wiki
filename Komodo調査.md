@@ -2,6 +2,8 @@
 
 UI関連が役に立つかもレポジトリが色んなとこに分散しすぎ
 
+Supernetとは？
+
 Wikiの説明が結構詳しい
 
 * link 
@@ -13,6 +15,7 @@ Wikiの説明が結構詳しい
     * 実装がとてもよいトレード関連のGUIアプリ
     * React製
   * http://docs.supernet.org/
+  * https://support.supernet.org/support/home
 
 ## ライブラリ
 
