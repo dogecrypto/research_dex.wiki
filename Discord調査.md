@@ -4,11 +4,28 @@
 
 ## bot
 
+* discordjsを利用すると良さそう
+
 ### プロジェクト
+
+* https://github.com/discordjs/discord.js/
+* https://discord.js.org/#/
+* https://github.com/reactiflux/discord-irc
 
 ### botの作り方
 
+* https://discord.js.org/#/docs/main/stable/examples/greeting
+* https://discord.js.org/#/docs/main/stable/general/welcome
+
+#### article
+
+* https://discord.js.org/#/docs/main/stable/general/welcome
+* https://medium.com/@gregjwww/how-to-build-a-discord-bot-6c5b612c651
 
 ### document
 
-* https://discordapp.com/developers/docs/intro
+* link 
+  * https://discordapp.com/developers/docs/intro
+  * https://discordapp.com/open-source
+  * https://github.com/discordapp
+  * https://github.com/discordapp/discord-api-docs
