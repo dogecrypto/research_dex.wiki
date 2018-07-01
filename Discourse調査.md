@@ -38,6 +38,7 @@ sudo rm -fr tmp/postgres
 * https://github.com/discourse/discourse/tree/master/bin/docker
 * https://github.com/discourse/discourse/blob/master/docs/DEVELOPER-ADVANCED.md
 * https://github.com/discourse/discourse/blob/master/docs/TROUBLESHOOTING.md
+* https://github.com/xpeppers/ansible-discourse#local-deployment-with-vagrant
 
 #### クラウド
 
@@ -119,8 +120,10 @@ Heroku, AWS, GCPあたりへのデプロイ方法調査する？
   * https://cloud.google.com/community/tutorials/setting-up-ruby-discourse
   * https://medium.com/@dapseen/deploy-discourse-on-google-app-engine-in-10-minutes-48e3ac1ef9ba
     * google app engineのlauncher使うのもよさそう
-
-* Amazon VPC使うとよさそう、Ansibleと連携して
+  * https://github.com/xpeppers/ansible-discourse
+  * Amazon VPC使うとよさそう、Ansibleと連携して
+    * https://github.com/xpeppers/ansible-discourse
+  * https://meta.discourse.org/t/automate-discourse-docker-with-ansible/67150
 
 ## 関連プロジェクト
 
