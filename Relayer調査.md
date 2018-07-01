@@ -11,3 +11,7 @@
   * https://github.com/AmadeusRelay
   * https://github.com/AmadeusRelay/AmadeusRelayFrontend
   * https://kovan.amadeusrelay.org/api-docs/
+
+## link
+
+* https://www.reddit.com/r/0xProject/comments/6zmqas/any_guides_on_how_to_set_up_a_0x_relayer/
