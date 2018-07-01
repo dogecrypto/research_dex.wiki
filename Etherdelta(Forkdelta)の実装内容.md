@@ -2,7 +2,7 @@
 
 Etherdeltaのフォークプロジェクトの実装内容確認
 
-https://forkdelta.github.io/
+* https://forkdelta.github.io/
 
 ## Smart Contract
 
