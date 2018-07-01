@@ -30,6 +30,10 @@ Auraのチャンネルにいる仮想通貨系ボット探す？ Blocky、Crypto
 * https://discordbots.org/bot/353373501274456065
   * coinmarket
 
+* https://discordbots.org/bot/395189067719114752
+  * butter 
+  * 仮想通貨系ボット　
+
 * link
   * https://discordbots.org/list/top
   * https://discordbots.org/list/certified
