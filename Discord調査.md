@@ -17,9 +17,11 @@
 
 ### 参考になるボット
 
+ニュース、仮想通貨系中心に
 
 * link
   * https://discordbots.org/list/top
+  * https://discordbots.org/list/certified
 
 ### botの作り方
 
