@@ -24,6 +24,12 @@ Auraのチャンネルにいる仮想通貨系ボット探す？ Blocky、Crypto
 * https://github.com/ReKTDevlol/NekoBot
   * 猫ボット、コマンド豊富
 
+* https://discordbots.org/bot/blocky
+  * blocy
+
+* https://discordbots.org/bot/353373501274456065
+  * coinmarket
+
 * link
   * https://discordbots.org/list/top
   * https://discordbots.org/list/certified
