@@ -40,7 +40,10 @@ Auraのチャンネルにいる仮想通貨系ボット探す？ Blocky、Crypto
 * https://discordbots.org/bot/431646320621781002
   * http://www.seems-legit.com
   * http://www.seems-legit.com/add-bot/
-  * 採用
+  * 採用?
+
+* https://discordbots.org/bot/news
+  * daily mirror
 
 * link
   * https://discordbots.org/list/top
@@ -48,6 +51,10 @@ Auraのチャンネルにいる仮想通貨系ボット探す？ Blocky、Crypto
   * https://botlist.co/platforms/discord
   * https://botlist.co/bots/filter?category=29&platform=
   * https://botlist.co/bots/filter?category=24&platform=
+
+### サーバー
+
+* https://discordbots.org/servers
 
 ### botの作り方
 
