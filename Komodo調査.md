@@ -9,6 +9,7 @@ UI関連が役に立つかも
 * https://github.com/KomodoPlatform/KomodoPlatform/wiki
 * https://github.com/hyperdexapp
   * 実装がとてもよいトレード関連のGUIアプリ
+  * React製
 
 * http://docs.supernet.org/
 
