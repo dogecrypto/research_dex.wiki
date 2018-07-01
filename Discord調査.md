@@ -63,6 +63,7 @@ Auraのチャンネルにいる仮想通貨系ボット探す？ Blocky、Crypto
 * link 
   * https://discord.js.org/#/docs/main/stable/examples/greeting
   * https://discord.js.org/#/docs/main/stable/general/welcome
+  * https://github.com/topics/discord-bot?o=desc&s=stars
 
 #### article
 
