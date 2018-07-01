@@ -49,6 +49,10 @@ Wikiの説明が結構詳しい
 ### インストール
 
 * https://github.com/KomodoPlatform/KomodoPlatform/wiki/Installing-and-Using-Komodo-Platform-(barterDEX)
+  * CLI Install
+
+
+* https://github.com/KomodoPlatform/BarterDEX
 
 ### API
 
