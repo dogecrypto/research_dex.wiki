@@ -18,8 +18,10 @@ By default, Parity will also run a JSONRPC server on `127.0.0.1:8545` and a webs
 
 ## 使い方
 
-* kovanで使う例
+### kovanで使う例
 
 ```
 parity --chain=kovan
 ```
+
+* https://github.com/kovan-testnet/config
