@@ -5,6 +5,7 @@
 * https://github.com/0xProject/0x-relayer-registry
   * ここみるといいかな
   * 17種類ある
+* https://github.com/0xProject/wiki/blob/master/community/List-of-Projects-Using-0x-Protocol.md
 
 ## プロジェクト
 
