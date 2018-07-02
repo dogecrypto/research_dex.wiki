@@ -25,3 +25,4 @@ parity --chain=kovan
 ```
 
 * https://github.com/kovan-testnet/config
+* https://github.com/cubedro/eth-net-intelligence-api
