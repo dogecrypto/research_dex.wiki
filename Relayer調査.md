@@ -2,6 +2,9 @@
 
 0x関連のrelay実装しているプロジェクトなどの調査
 
+* https://github.com/0xProject/0x-relayer-registry
+  * ここみるといいかな
+
 ## プロジェクト
 
 * https://github.com/NoteGio/openrelay
