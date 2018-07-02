@@ -4,6 +4,7 @@
 
 * https://github.com/0xProject/0x-relayer-registry
   * ここみるといいかな
+  * 17種類ある
 
 ## プロジェクト
 
