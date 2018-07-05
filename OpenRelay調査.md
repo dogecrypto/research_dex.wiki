@@ -81,6 +81,7 @@ update-ca-certificatesを使う？
 
 ### ERROR: Cannot locate specified Dockerfile: Dockerfile.blockmonitor
 
+blockmonitorとblockmonitorngのイメージがあるが、blockmonitorngイメージはないっぽいので、blockmonitorのイメージを使う
 
 ## docker tips
 
