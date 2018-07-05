@@ -52,6 +52,8 @@ update-ca-certificatesを使う？
 
 * https://superuser.com/questions/437330/how-do-you-add-a-certificate-authority-ca-to-ubuntu
 
+* https://stackoverflow.com/questions/24675167/ca-certificates-mac-os-x
+
 ## link
 
 * https://github.com/NoteGio/openrelay
