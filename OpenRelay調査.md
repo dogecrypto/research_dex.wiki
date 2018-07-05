@@ -9,11 +9,15 @@ Some time ago, we used to deploy to production based on the :latest tag for each
 
 So we set it to specify the tags with an environment variable. When we do a deployment, we run:
 
+```
 TAG=$(date +"%s") docker-compose -f docker-compose-testrpc.yml build
+```
 
 To build, then check the tag that was created, and do something like:
 
+```
 TAG=1526503938 docker-compose -f docker-compose-testrpc.yml push
+```
 
 to push out a specifically named version. Then in our production environment we can drop in that tag number to change our deployments to that specific tag.
 
@@ -23,13 +27,17 @@ You have a couple of options:
 
 You could grab the latest build number from dockerhub, and pull that. Here you can see that the latest version of fundcheckrelay is 1527786153. We update all our tags at once, so you can do:
 
+```
 TAG=1527786153 docker-compose -f docker-compose-testrpc.yml pull
+```
 
 to get that specific version.
 
 Alternatively, you could build your own with:
 
+```
 docker-compose -f docker-compose-testrpc.yml build
+```
 
 Which will build the docker files on your local system.
 
