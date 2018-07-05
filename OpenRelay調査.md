@@ -56,8 +56,8 @@ Which will build the docker files on your local system.
 ### 起動
 
 ```
-TAG=1527786153 docker-compose up
-TAG=1527786153 docker-compose up --build
+TAG=1527786153 docker-compose  -f docker-compose-testrpc.yml up
+TAG=1527786153 docker-compose  -f docker-compose-testrpc.yml up --build
 docker-compose run
 ```
 
