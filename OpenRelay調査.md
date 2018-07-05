@@ -41,6 +41,9 @@ docker-compose -f docker-compose-testrpc.yml build
 
 Which will build the docker files on your local system.
 
+
+* https://docs.docker.com/compose/gettingstarted/#step-8-experiment-with-some-other-commands
+
 ## Tips
 
 
