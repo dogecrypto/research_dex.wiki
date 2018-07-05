@@ -115,3 +115,5 @@ $ docker-compose down --volumes
 * https://github.com/NoteGio/openrelay
 * https://hub.docker.com/r/openrelay/fundcheckrelay/tags/
 * https://github.com/NoteGio/openrelay/issues/9
+
+* https://docs.docker.com/compose/production/#compose-documentation
