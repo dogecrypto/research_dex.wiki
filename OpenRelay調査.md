@@ -97,6 +97,14 @@ docker rmi $(docker images -q)
 
 docker rmi --force $(docker images -q)
 
+
+### General tips
+
+daemon
+
+```
+docker-compose up -d
+```
 ## link
 
 * https://github.com/NoteGio/openrelay
