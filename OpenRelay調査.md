@@ -47,6 +47,8 @@ Which will build the docker files on your local system.
 
 * https://manuals.gfi.com/en/kerio/connect/content/server-configuration/ssl-certificates/adding-trusted-root-certificates-to-the-server-1605.html
 
+* https://superuser.com/questions/437330/how-do-you-add-a-certificate-authority-ca-to-ubuntu
+
 ## link
 
 * https://github.com/NoteGio/openrelay
