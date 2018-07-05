@@ -54,6 +54,7 @@ Which will build the docker files on your local system.
 ### 起動
 
 ```
+docker-compose run
 docker-compose up
 ```
 
