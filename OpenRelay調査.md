@@ -86,6 +86,7 @@ update-ca-certificatesを使う？
 
 ### container tips
 
+```
 stop all containers:
 docker kill $(docker ps -q)
 
@@ -96,6 +97,7 @@ remove all docker images
 docker rmi $(docker images -q)
 
 docker rmi --force $(docker images -q)
+```
 
 
 ### General tips
