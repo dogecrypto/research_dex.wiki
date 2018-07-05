@@ -100,10 +100,15 @@ docker rmi --force $(docker images -q)
 
 ### General tips
 
-daemon
-
-```
+```bsh
 docker-compose up -d
+
+$ docker-compose stop
+
+You can bring everything down, removing the containers entirely, with the down command. Pass --volumes to also remove the data volume used by the Redis container:
+
+$ docker-compose down --volumes
+
 ```
 ## link
 
