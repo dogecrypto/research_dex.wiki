@@ -18,6 +18,8 @@ So we set it to specify the tags with an environment variable. When we do a depl
 
 ```
 TAG=$(date +"%s") docker-compose -f docker-compose-testrpc.yml build
+
+TAG=1527786153 docker-compose -f docker-compose-testrpc.yml build
 ```
 
 To build, then check the tag that was created, and do something like:
