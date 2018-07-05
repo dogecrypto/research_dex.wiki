@@ -110,6 +110,10 @@ You can bring everything down, removing the containers entirely, with the down c
 $ docker-compose down --volumes
 
 ```
+
+* https://docs.docker.com/compose/gettingstarted/#step-8-experiment-with-some-other-commands
+* https://docs.docker.com/compose/reference/
+
 ## link
 
 * https://github.com/NoteGio/openrelay
