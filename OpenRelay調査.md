@@ -50,6 +50,7 @@ update-ca-certificatesを使う？
 
 * https://manuals.gfi.com/en/kerio/connect/content/server-configuration/ssl-certificates/adding-trusted-root-certificates-to-the-server-1605.html
 
+* https://docs.docker.com/compose/overview/#features
 * https://superuser.com/questions/437330/how-do-you-add-a-certificate-authority-ca-to-ubuntu
 
 * https://stackoverflow.com/questions/24675167/ca-certificates-mac-os-x
