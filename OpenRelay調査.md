@@ -2,8 +2,15 @@
 
 0xのopen relayer
 
-## ビルド
+## 動かし方
 
+### ビルド
+
+certが必要になる
+```
+cp /etc/ssl/cert.pem ~/target_folder/docker_cfg/
+openssl x509 -outform der -in cert.pem -out ca-certificates.crt
+```
 
 Some time ago, we used to deploy to production based on the :latest tag for each image. At times, this made upgrades difficult, because docker wouldn't always pick up the latest version of the "latest" tag.
 
@@ -43,6 +50,12 @@ Which will build the docker files on your local system.
 
 
 * https://docs.docker.com/compose/gettingstarted/#step-8-experiment-with-some-other-commands
+
+### 起動
+
+```
+docker-compose up
+```
 
 ## Tips
 
