@@ -4,7 +4,7 @@
 
 ## ビルド
 
-```
+
 Some time ago, we used to deploy to production based on the :latest tag for each image. At times, this made upgrades difficult, because docker wouldn't always pick up the latest version of the "latest" tag.
 
 So we set it to specify the tags with an environment variable. When we do a deployment, we run:
@@ -32,7 +32,6 @@ Alternatively, you could build your own with:
 docker-compose -f docker-compose-testrpc.yml build
 
 Which will build the docker files on your local system.
-```
 
 ## link
 
