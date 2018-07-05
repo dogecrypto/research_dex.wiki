@@ -95,6 +95,8 @@ docker rm $(docker ps -a -q)
 remove all docker images
 docker rmi $(docker images -q)
 
+docker rmi --force $(docker images -q)
+
 ## link
 
 * https://github.com/NoteGio/openrelay
