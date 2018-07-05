@@ -78,6 +78,9 @@ update-ca-certificatesを使う？
 * https://stackoverflow.com/questions/24675167/ca-certificates-mac-os-x
 
 * https://gist.github.com/1stvamp/2158128
+
+### ERROR: Cannot locate specified Dockerfile: Dockerfile.blockmonitor
+
 ## link
 
 * https://github.com/NoteGio/openrelay
