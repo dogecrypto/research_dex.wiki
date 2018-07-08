@@ -115,6 +115,10 @@ dappradar利用するのもあり
   * https://openledger.info/
   * https://github.com/openledger
 
+* bisq
+  * https://bisq.network/
+  * オープンソースアプリが優秀？
+
 * ddex
   * dex
   * オープンソースプロジェクトは少なめ
