@@ -172,7 +172,6 @@ dappradar利用するのもあり
   * waves platform上には15892 tokenがある
   * Scala、TypeScript利用
   * blockchainは独自実装？
-  * 
   * https://docs.wavesplatform.com/
   * https://wavesplatform.com/
   * https://wavesplatform.com/developers
