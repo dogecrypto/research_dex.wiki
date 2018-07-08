@@ -201,6 +201,10 @@ dappradar利用するのもあり
   * https://www.blocknet.co/
   * https://coinmarketcap.com/currencies/blocknet/
 
+* shapeshift
+  * https://shapeshift.io
+  * MyCryptoとかで使われてる　
+
 * airswap
   * token rank 151
   * オフチェーン注文
