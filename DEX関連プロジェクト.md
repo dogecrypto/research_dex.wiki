@@ -243,6 +243,15 @@ dappradar利用するのもあり
   * forkdeltaというかdexまとめ管理？
   * The Ethereum decentralized exchange assistant. Check token balances, transaction details & trade history. 
 
+* https://github.com/0xchange/0xchange
+  * 0xの利用例
+
+* https://github.com/lunochkin/dex
+  * 0x based dex
+
+* https://github.com/OasisDEX/oasis-react
+  * oasis frontend
+
 ## UI関連
 
 * https://github.com/openledger/graphene-ui
