@@ -260,6 +260,8 @@ dappradar利用するのもあり
 
 * https://github.com/ProofSuite/amp-dex
   * 見てないけど動くかも
+  * https://www.proofsuite.com/
+  * https://github.com/ProofSuite/amp-exchange-components
 
 ## UI関連
 
