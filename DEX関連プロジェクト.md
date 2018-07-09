@@ -236,6 +236,12 @@ dappradar利用するのもあり
   * https://github.com/swaponline/
   * まだできたばかりかな
 
+* https://github.com/DeltaBalances/DeltaBalances.github.io
+  * forkdeltaに近い？
+  * reactとかは使っていない
+  * 結構参考になるね
+  * forkdeltaというかdexまとめ管理？
+
 ## UI関連
 
 * https://github.com/openledger/graphene-ui
