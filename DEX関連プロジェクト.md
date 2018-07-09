@@ -267,7 +267,7 @@ dappradar利用するのもあり
 
 * https://github.com/protinam/0x-orderbook-server
   * orderbook server
-
+  * apiの実装例
 
 ## UI関連
 
