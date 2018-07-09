@@ -258,6 +258,9 @@ dappradar利用するのもあり
   * https://github.com/OasisDEX/oasis
   * テストネットワークの有名コイン情報とかわかってよい
 
+* https://github.com/ProofSuite/amp-dex
+  * 見てないけど動くかも
+
 ## UI関連
 
 * https://github.com/openledger/graphene-ui
