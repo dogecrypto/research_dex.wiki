@@ -228,6 +228,13 @@ dappradar利用するのもあり
   * https://github.com/AltCoinExchange/ethatomicswap
     * 開発してる？
 
+* https://github.com/BANKEX
+  
+* https://komodoplatform.com/barterdex-added-to-blockfolio/
+
+* https://swap.online/
+  * https://github.com/swaponline/
+  
 
 ## UI関連
 
