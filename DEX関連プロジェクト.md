@@ -241,6 +241,7 @@ dappradar利用するのもあり
   * reactとかは使っていない
   * 結構参考になるね
   * forkdeltaというかdexまとめ管理？
+  * The Ethereum decentralized exchange assistant. Check token balances, transaction details & trade history. 
 
 ## UI関連
 
