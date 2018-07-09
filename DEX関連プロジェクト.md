@@ -251,9 +251,11 @@ dappradar利用するのもあり
 
 * https://github.com/OasisDEX/oasis-react
   * oasis frontend
+  * dexもswapもあるのか
   * react
   * https://github.com/OasisDEX
   * https://github.com/OasisDEX/oasis-direct
+  * https://github.com/OasisDEX/oasis
   * テストネットワークの有名コイン情報とかわかってよい
 
 ## UI関連
